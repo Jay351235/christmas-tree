@@ -4016,7 +4016,7 @@ void main() {
     vec3 col=mix(green,teal,smoothstep(0.05,0.42,h));
     col=mix(col,violet,smoothstep(0.40,0.85,h)*0.75);
     float lum=dot(col,vec3(0.299,0.587,0.114));
-    col=mix(vec3(lum),col,1.55)*0.72;
+    col=mix(vec3(lum),col,1.55)*0.52;
     vec3 bg=vec3(0.010,0.013,0.024);
     vec3 outc=bg+col*glow*0.95;
     outc=mix(vec3(0.005,0.006,0.010),outc,smoothstep(-0.05,0.03,h));
